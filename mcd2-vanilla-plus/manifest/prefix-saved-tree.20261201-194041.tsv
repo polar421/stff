@@ -1,0 +1,45 @@
+d	48	2026-12-01 16:27	Config
+d	42	2026-12-01 16:27	Config/CrashReportClient/UECC-Windows-6B0F7DCA43B57F07FF87AE80BC84C7EE
+f	410	2026-12-01 16:27	Config/CrashReportClient/UECC-Windows-6B0F7DCA43B57F07FF87AE80BC84C7EE/CrashReportClient.ini
+d	40	2026-12-01 16:27	Config/Windows
+f	194	2026-12-01 16:27	Logs/cef3-backup-2026.12.01-22.27.27.log
+d	12	2026-12-01 16:27	webcache_4430/Code Cache
+d	28	2026-12-01 16:27	webcache_4430/Code Cache/js
+f	24	2026-12-01 16:27	webcache_4430/Code Cache/js/index
+d	28	2026-12-01 16:27	webcache_4430/Code Cache/js/index-dir
+f	48	2026-12-01 16:27	webcache_4430/Code Cache/js/index-dir/the-real-index
+d	28	2026-12-01 16:27	webcache_4430/Code Cache/wasm
+f	24	2026-12-01 16:27	webcache_4430/Code Cache/wasm/index
+d	28	2026-12-01 16:27	webcache_4430/Code Cache/wasm/index-dir
+f	48	2026-12-01 16:27	webcache_4430/Code Cache/wasm/index-dir/the-real-index
+f	367	2026-12-01 16:27	webcache_4430/LocalPrefs.json
+d	14	2026-12-01 16:27	webcache_4430/Local Storage
+f	0	2026-12-01 16:27	webcache_4430/Local Storage/leveldb/000003.log
+f	16	2026-12-01 16:27	webcache_4430/Local Storage/leveldb/CURRENT
+f	0	2026-12-01 16:27	webcache_4430/Local Storage/leveldb/LOCK
+f	41	2026-12-01 16:27	webcache_4430/Local Storage/leveldb/MANIFEST-000001
+f	131072	2026-12-01 16:27	webcache_4430/Visited Links
+d	276	2026-12-01 16:28	SaveGames
+d	174	2026-12-01 16:28	webcache_4430
+f	111	2026-12-01 16:28	webcache_4430/Network Persistent State
+d	42	2026-12-01 16:55	Config/CrashReportClient/UECC-Windows-2533DA9D48C07F5E44E123866650D658
+f	410	2026-12-01 16:55	Config/CrashReportClient/UECC-Windows-2533DA9D48C07F5E44E123866650D658/CrashReportClient.ini
+f	194	2026-12-01 16:55	Logs/cef3-backup-2026.12.01-22.55.44.log
+f	333	2026-12-01 16:55	webcache_4430/Local Storage/leveldb/LOG.old
+d	270	2026-12-01 16:57	Config/CrashReportClient
+d	42	2026-12-01 16:57	Config/CrashReportClient/UECC-Windows-EBBBBFF94633D6C4E532C98B5BFE8566
+f	410	2026-12-01 16:57	Config/CrashReportClient/UECC-Windows-EBBBBFF94633D6C4E532C98B5BFE8566/CrashReportClient.ini
+d	156	2026-12-01 16:57	Logs
+f	2851	2026-12-01 16:57	SaveGames/auth_dynamic_ent.jwt.bin.sav
+f	3443	2026-12-01 16:57	SaveGames/entitlements.jwt.bin.sav
+f	188	2026-12-01 16:57	SaveGames/Guid.bin.sav
+d	72	2026-12-01 16:57	webcache_4430/blob_storage
+d	0	2026-12-01 16:57	webcache_4430/blob_storage/4d060b1c-4e68-484f-8b45-f18493b5c8be
+d	92	2026-12-01 16:57	webcache_4430/Local Storage/leveldb
+f	333	2026-12-01 16:57	webcache_4430/Local Storage/leveldb/LOG
+f	280	2026-12-01 16:59	Logs/cef3.log
+d	130	2026-12-01 17:11	
+f	1635	2026-12-01 17:11	Config/Windows/GameUserSettings.ini
+f	620039	2026-12-01 17:11	Dungeons_PCD3D_SM6.upipelinecache
+f	39327	2026-12-01 17:11	SaveGames/Character7c5b2b90-edd6-11f1-8006-05a58a09e902.sav
+f	8430	2026-12-01 17:11	SaveGames/GlobalSaveDataDefault.sav
